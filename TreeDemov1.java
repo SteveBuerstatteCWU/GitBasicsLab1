@@ -66,8 +66,7 @@ class Node{
 			   return;
 		   }
 		   
-		   System.out.println(root);
-		   
+		   System.out.println(root.value);
 		   preOrderTraversal(root.left);
 		   preOrderTraversal(root.right);
 		   
@@ -79,7 +78,14 @@ class Node{
 	   in-order traversal
 	   */
 	   public void inOrderTraversal(Node root){
-	      //implement in here
+	      if(root == null)
+	      {
+	    	  return;
+	      }
+		   
+		   inOrderTraversal(root.left);
+		   System.out.println(root.value);
+		   inOrderTraversal(root.right);
 	   }
 	   
 	   
@@ -171,7 +177,7 @@ class Node{
 	public class TreeDemov1{
 	   public static void main(String[] args){
 	      BinarySearchTree t1  = new BinarySearchTree();
-	      t1.insert( 24);
+	      t1.insert(24);
 	      t1.insert(80);
 	      t1.insert(18);
 	      t1.insert(9);
