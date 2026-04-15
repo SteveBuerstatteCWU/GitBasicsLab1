@@ -144,8 +144,15 @@ class Node{
 	   with a largest key
 	   */
 	   public int getMax(Node root){
-		return 0;
-         //implement in here
+		
+		   if(root.right == null)
+		   {
+			   return root.value;
+		   }
+		   else
+		   {
+			   return getMax(root.right);
+		   }
 	   }
 	   
 	   
@@ -197,7 +204,11 @@ class Node{
 	      t1.insert(9);
 	      t1.insert(90);
 	      t1.insert(22);
-	            
+	       
+	      System.out.print("Max: ");
+	      System.out.println(t1.getMax(t1.root));
+	      System.out.println("------------");
+	      System.out.print("min: ");
 	      System.out.println(t1.getMin(t1.root));
 	      System.out.println("------------");
 	      //
