@@ -125,8 +125,15 @@ class Node{
 	   with a smallest key
 	   */
 	   public int getMin(Node root){
-		return 0;
-         //implement in here
+		
+		   if(root.left == null)
+		   {
+			   return root.value;
+		   }
+		   else
+		   {
+			   return getMin(root.left);
+		   }
 	      
 	   }
 	  
@@ -191,6 +198,9 @@ class Node{
 	      t1.insert(90);
 	      t1.insert(22);
 	            
+	      System.out.println(t1.getMin(t1.root));
+	      System.out.println("------------");
+	      //
 	      System.out.print("in-order :   ");
 	      t1.inOrderTraversal(t1.root);
 	      System.out.println();
