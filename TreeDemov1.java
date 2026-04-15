@@ -113,8 +113,24 @@ class Node{
 	   with a specific value
 	   */
 	   public boolean find(Node root, int key){
-		return false;
-		 //implement in here
+		
+		   if(root == null)
+		   {
+			   return false;
+		   }
+		   
+		   if(root.value == key)
+		   {
+			   return true;
+		   }
+		   else if(key < root.value)
+		   {
+			   return find(root.left, key);
+		   }
+		   else
+		   {
+			  return find(root.right, key);
+		   }
 		  
 	   }
 	   
@@ -210,6 +226,11 @@ class Node{
 	      System.out.println("------------");
 	      System.out.print("min: ");
 	      System.out.println(t1.getMin(t1.root));
+	      System.out.println("------------");
+	      System.out.print("find 7: ");
+	      System.out.println(t1.find(t1.root, 7));
+	      System.out.print("find 22: ");
+	      System.out.println(t1.find(t1.root, 22));
 	      System.out.println("------------");
 	      //
 	      System.out.print("in-order :   ");
