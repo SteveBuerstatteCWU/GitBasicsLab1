@@ -235,7 +235,16 @@ class Node{
 	      //
 	      System.out.print("in-order :   ");
 	      t1.inOrderTraversal(t1.root);
-	      System.out.println();
+	      System.out.println("------------");
+	      System.out.print("post-order :   ");
+	      t1.postOrderTraversal(t1.root);
+	      System.out.println("------------");
+	      System.out.print("pre-order :   ");
+	      t1.preOrderTraversal(t1.root);
+	      System.out.println("------------");
+	      System.out.println("in-order deleting nine");
+	      t1.delete(t1.root, 9);
+	      t1.inOrderTraversal(t1.root);
 	           
 	      
 	   }  
